@@ -1,0 +1,6 @@
+genome hg38
+trackDb trackDb_hg38.txt
+
+genome panTro4
+trackDb trackDb_panTro4.txt
+

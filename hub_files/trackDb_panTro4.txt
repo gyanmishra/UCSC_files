@@ -1,0 +1,16 @@
+# Chimp bigWig signal track
+track chimpSignal
+shortLabel Chimp Signal
+longLabel Chimp sample signal track (bigWig)
+type bigWig
+visibility full
+bigDataUrl http://yourserver.org/data/panTro6/chimp_signal.bw
+
+# Chimp interaction track
+track chimpInteractions
+shortLabel Chimp Interactions
+longLabel Chimp sample chromatin interactions
+type bigInteract
+visibility pack
+bigDataUrl http://yourserver.org/data/panTro6/chimp_interactions.bigInteract
+

@@ -1,0 +1,5 @@
+hub human_chimp_hub
+shortLabel Human-Chimp Hub
+longLabel Comparative hub with human and chimp tracks
+genomesFile genomes.txt
+email youremail@example.com
