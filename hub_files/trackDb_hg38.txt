@@ -12,4 +12,4 @@ shortLabel Human Interactions
 longLabel Human sample chromatin interactions
 type bigInteract
 visibility pack
-bigDataUrl https://github.com/gyanmishra/UCSC_files/blob/main/junctions/bulk_iPSC_P21_Hy1-25.hg38.bb
+bigDataUrl https://github.com/gyanmishra/UCSC_files/blob/main/junctions/bulk_iPSC_P21_Hy1-25.hg38.junctions.bb
