@@ -4,7 +4,7 @@ shortLabel Human Signal
 longLabel Human sample signal track (bigWig)
 type bigWig
 visibility full
-bigDataUrl http://172.232.115.160/bigwig/bulk_iPSC_P28_H20961.hg38.bw
+bigDataUrl https://github.com/gyanmishra/UCSC_files/blob/main/bigwig/bulk_iPSC_P21_Hy1-25.hg38.bw
 
 # Human interaction track
 track humanInteractions
@@ -12,5 +12,4 @@ shortLabel Human Interactions
 longLabel Human sample chromatin interactions
 type bigInteract
 visibility pack
-bigDataUrl http://172.232.115.160/junctions/bulk_iPSC_P28_H20961.hg38.junctions.bb
-
+bigDataUrl https://github.com/gyanmishra/UCSC_files/blob/main/junctions/bulk_iPSC_P21_Hy1-25.hg38.bb
